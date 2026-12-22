@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Şehir Rehberi</string>
+
+    <!-- Login -->
+    <string name="auth_subtitle">Antalya\'yı keşfet, mekan ekle, yorum yap</string>
+    <string name="login">Giriş Yap</string>
+    <string name="register">Kayıt Ol</string>
+    <string name="logout">Çıkış yap</string>
+    <string name="username">Kullanıcı adı</string>
+    <string name="password">Şifre</string>
+    <string name="password_hint">En az 6 karakter</string>
+
+    <!-- Categories -->
+    <string name="category_cafe">Kafe</string>
+    <string name="category_study">Çalışma Alanı</string>
+    <string name="category_restaurant">Restoran</string>
+    <string name="category_history">Tarihi Yer</string>
+    <string name="category_nature">Doğa ve Plaj</string>
+    <string name="category_concert">Konser</string>
+    <string name="category_exhibition">Sergi</string>
+
+    <!-- Map -->
+    <string name="search_hint">Mekan veya adres ara</string>
+    <string name="nearby">Yakındakiler</string>
+    <string name="my_location">Konumuma git</string>
+    <string name="share_location">Konumumu paylaş</string>
+    <string name="share_location_text">Şu an buradayım: %1$s</string>
+    <string name="location_unknown">Konum bulunamadı. GPS\'in açık olduğundan ve konum izni verdiğinizden emin olun.</string>
+    <string name="nothing_found">Sonuç bulunamadı.</string>
+    <string name="osm_credit">© OpenStreetMap katkıda bulunanlar</string>
+
+    <!-- Place details -->
+    <string name="no_rating">Henüz puan yok</string>
+    <string name="give_stars">%1$d yıldız ver</string>
+    <string name="hours_value">Çalışma saatleri: %1$s</string>
+    <string name="added_by">Ekleyen: %1$s</string>
+    <string name="directions">Yol Tarifi Al</string>
+    <string name="no_maps_app">Harita uygulaması bulunamadı.</string>
+    <string name="share">Paylaş</string>
+    <string name="add_favorite">Favorilere ekle</string>
+    <string name="remove_favorite">Favorilerden çıkar</string>
+    <string name="your_review">Yorumunuz</string>
+    <string name="comment">Yorum</string>
+    <string name="send">Gönder</string>
+    <string name="reviews">Yorumlar (%1$d)</string>
+
+    <!-- Add / edit a place -->
+    <string name="add_place">Yeni Mekan / Etkinlik</string>
+    <string name="edit_place">Düzenle</string>
+    <string name="pick_point">Haritaya dokunarak konum seçin</string>
+    <string name="use_my_location">Mevcut Konumumu Kullan</string>
+    <string name="name">Ad</string>
+    <string name="category">Kategori</string>
+    <string name="description">Açıklama</string>
+    <string name="address">Adres</string>
+    <string name="hours">Çalışma saatleri (ör. 09:00 - 22:00)</string>
+    <string name="pick_date">Etkinlik tarihini seçin</string>
+    <string name="add_photo">Fotoğraf</string>
+    <string name="remove_photo">Fotoğrafı kaldır</string>
+
+    <!-- Saved places and profile -->
+    <string name="saved_title">Kaydedilenler ve profil</string>
+    <string name="favorites">Favoriler</string>
+    <string name="my_places">Eklediklerim</string>
+    <string name="no_favorites">Henüz favori yok. Bir mekanın sayfasında kalp simgesine dokunun.</string>
+    <string name="no_my_places">Henüz mekan eklemediniz.</string>
+    <string name="delete">Sil</string>
+    <string name="delete_question">Silinsin mi?</string>
+
+    <!-- General -->
+    <string name="back">Geri</string>
+    <string name="next">İleri</string>
+    <string name="ok">Tamam</string>
+    <string name="cancel">Vazgeç</string>
+    <string name="save">Kaydet</string>
+    <string name="clear">Temizle</string>
+    <string name="close">Kapat</string>
+    <string name="retry">Tekrar dene</string>
+    <string name="error_connection">Bağlantı kurulamadı. Sunucunun ve internetin açık olduğunu kontrol edin.</string>
+    <string name="error_server">Bir hata oluştu, tekrar deneyin.</string>
+</resources>
