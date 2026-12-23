@@ -1,15 +1,22 @@
 # Şehir Rehberi (City Guide)
 
-An Android app that shows places and events around you on a map. Users can log in, add
-places, write reviews with 1–5 stars and save favourites. The data is kept by our own
-server, which runs on the laptop.
+A native Android app for discovering a city. It shows places and events around you on a map. You can
+log in, add your own places, write reviews with 1–5 stars, get directions and save favourites that also
+work offline. The app talks to its own REST server with an SQL database. The sample data is set in
+Antalya, Turkey, and the app's interface is in Turkish.
+
+Built for a university mobile programming course.
+
+| Map | Place details | Add a place | Favourites |
+|:---:|:---:|:---:|:---:|
+| <img src="docs/screenshots/map.png" width="200" alt="Map of Antalya with a coloured pin for each place and a card for the selected one"> | <img src="docs/screenshots/details.png" width="200" alt="Details of Hadrian's Gate with rating, address, directions button and review form"> | <img src="docs/screenshots/add-place.png" width="200" alt="Form for adding a place, with a map for choosing the location"> | <img src="docs/screenshots/saved.png" width="200" alt="List of favourite places"> |
 
 | Part | Folder | Built with |
 |---|---|---|
 | Android app | `app/` | Kotlin, Jetpack Compose, osmdroid (OpenStreetMap), Retrofit, Room |
 | Back-end | `server/` | Kotlin, Ktor, SQLite, JWT login |
 
-How the code works, with likely exam questions: [docs/WALKTHROUGH.md](docs/WALKTHROUGH.md)
+How the code works, file by file: [docs/WALKTHROUGH.md](docs/WALKTHROUGH.md)
 
 ## How to run it
 
